@@ -368,7 +368,7 @@ CRATES="
 	serde@1.0.229
 	serde_core@1.0.229
 	serde_derive@1.0.229
-	serde_json@1.0.151
+	serde_json@1.0.157
 	serde_spanned@1.1.1
 	sha1dc@0.1.5
 	sha2@0.10.9
@@ -459,7 +459,6 @@ CRATES="
 	tree-sitter-vim@0.4.0
 	tree-sitter-vue-next@0.1.0
 	tree-sitter-xml@0.7.0
-	tree-sitter-yaml@0.7.2
 	tree-sitter@0.25.10
 	ts-parser-perl@2.0.5
 	two-face@0.5.2+bat-0.26.1
